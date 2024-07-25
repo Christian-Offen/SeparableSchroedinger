@@ -37,7 +37,6 @@ function ConjugateMomenta_p1(Ld,q0,q1)
 end
 
 function Step1(Ld,q0,p0)
-    #q1guess = zeros(size(q0)[1])
     q1guess = q0
     objective = q1 -> p0-ConjugateMomenta_p0(Ld,q0,q1)
     return nlsolve(objective,q1guess,autodiff =:forward)
@@ -48,5 +47,19 @@ function ComputeTrajectory(Ld,q0,p0,steps)
     return DELSolve(Ld,q0,q1,steps)
 end
 
+
+### degenerate Lagrangians linear in velocities
+
+function InitMomentum_lin(L,q0)
+    qdot = zeros(size(q0))
+    p0=ForwardDiff.gradient(qdot->L(q0,qdot),qdot)
+    return p0
+end
+
+function ComputeTrajectory_lin(L,Ld,q0,steps)
+    p0 = InitMomentum_lin(L,q0)
+    QTrj = ComputeTrajectory(Ld,q0,p0,steps)
+    return QTrj
+end
 
 
