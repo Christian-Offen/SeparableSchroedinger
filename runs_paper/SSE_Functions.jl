@@ -13,6 +13,11 @@ function randH(dim)
     return 1/2*(HQ + transpose(conj(HQ)))
 end
 
+# generate random Hermitian operator to a specified random state
+function randH(rng,dim)
+    HQ=rand(rng,dim,dim).+rand(rng,dim,dim)*im
+    return 1/2*(HQ + transpose(conj(HQ)))
+end
 
 ############# Separable Schroedinger equation #####################
 
