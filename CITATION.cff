@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the article in preferred-citation."
+title: "Numerical approaches to entangling dynamics from variational principles"
+authors:
+  - family-names: Offen
+    given-names: Christian
+    orcid: "https://orcid.org/0000-0002-5940-8057"
+  - family-names: Wembe
+    given-names: Boris
+  - family-names: Ares
+    given-names: Laura
+  - family-names: Sperling
+    given-names: Jan
+  - family-names: Ober-Blöbaum
+    given-names: Sina
+date-released: 2026-06-05
+preferred-citation:
+  type: article
+  title: "Numerical approaches to entangling dynamics from variational principles"
+  authors:
+    - family-names: Offen
+      given-names: Christian
+      orcid: "https://orcid.org/0000-0002-5940-8057"
+    - family-names: Wembe
+      given-names: Boris
+    - family-names: Ares
+      given-names: Laura
+    - family-names: Sperling
+      given-names: Jan
+    - family-names: Ober-Blöbaum
+      given-names: Sina
+  journal: "Journal of Physics A: Mathematical and Theoretical"
+  year: 2026
+  volume: "59"
+  issue: "22"
+  doi: "10.1088/1751-8121/ae6d51"
